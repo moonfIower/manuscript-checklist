@@ -1,0 +1,9 @@
+{
+  "id": "manuscript-checklist",
+  "name": "Manuscript Checklist",
+  "version": "2.24.0",
+  "minAppVersion": "1.15.1",
+  "description": "Track manuscript goals, chapters, writing progress, and story elements from linked reference notes.",
+  "author": "Kimber Severance",
+  "isDesktopOnly": true
+}
